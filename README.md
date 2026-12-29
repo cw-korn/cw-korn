@@ -8,7 +8,6 @@
 | [Minecraft agents](https://github.com/cw-korn/minecraft-agents) | Two combat bots, one rule-based and one that learns with Q-learning | JavaScript, Mineflayer |
 | [Python loop exercise generator](https://github.com/cw-korn/pcg_exercise_generator) | Generates fill-in-the-blank coding exercises and tracks your progress | Python |
 | [Story share alert](https://github.com/cw-korn/story-share-alert) | Notifies you when your Instagram story's share count goes up | Python |
-| [Senior project prototype](https://github.com/cw-korn/senior-project) | Early Android prototype of an app for learning C | Kotlin, Jetpack Compose |
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cw.korn_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/cwkorn) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/PopKorn0505) 
