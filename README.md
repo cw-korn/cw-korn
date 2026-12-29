@@ -2,20 +2,11 @@
 🎓 I'm a master's student in information science at JAIST in Japan, with a background in computer engineering.<br>🛠️ I like building apps, bots and small tools, and experimenting with AI agents.<br>💬 Contact me on social media ⬇️
 
 ## 🚀 Projects:
-<table>
-<tr>
-<td width="320"><a href="https://github.com/cw-korn/thock"><img src="https://raw.githubusercontent.com/cw-korn/thock/main/docs/preview.png" width="300" alt="Thock's tray menu"></a></td>
-<td><b><a href="https://github.com/cw-korn/thock">Thock</a></b><br>Windows tray app that plays real mechanical keyboard sounds as you type<br><sub>C#, .NET</sub></td>
-</tr>
-<tr>
-<td width="320"><a href="https://youtu.be/i6j9sf0AAwI"><img src="https://raw.githubusercontent.com/cw-korn/minecraft-agents/main/docs/preview.jpg" width="300" alt="Watch the Minecraft combat video"></a></td>
-<td><b><a href="https://github.com/cw-korn/minecraft-agents">Minecraft agents</a></b><br>Two combat bots, one rule-based and one that learns with Q-learning. <a href="https://youtu.be/i6j9sf0AAwI">▶️ Watch the video</a><br><sub>JavaScript, Mineflayer</sub></td>
-</tr>
-<tr>
-<td width="320"><a href="https://github.com/cw-korn/pcg_exercise_generator"><img src="https://raw.githubusercontent.com/cw-korn/pcg_exercise_generator/main/docs/exercise.png" width="300" alt="A generated loop exercise"></a></td>
-<td><b><a href="https://github.com/cw-korn/pcg_exercise_generator">Python loop exercise generator</a></b><br>Generates fill-in-the-blank coding exercises and tracks your progress<br><sub>Python</sub></td>
-</tr>
-</table>
+| Project | What it is | Built with |
+|---|---|---|
+| [Thock](https://github.com/cw-korn/thock) | Windows tray app that plays real mechanical keyboard sounds as you type | C#, .NET |
+| [Minecraft agents](https://github.com/cw-korn/minecraft-agents) | Two combat bots, one rule-based and one that learns with Q-learning ([video](https://youtu.be/i6j9sf0AAwI)) | JavaScript, Mineflayer |
+| [Python loop exercise generator](https://github.com/cw-korn/pcg_exercise_generator) | Generates fill-in-the-blank coding exercises and tracks your progress | Python |
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cw.korn_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/cwkorn) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/PopKorn0505) 
