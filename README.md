@@ -12,7 +12,7 @@
 <td><b><a href="https://github.com/cw-korn/minecraft-agents">Minecraft agents</a></b><br>Two combat bots, one rule-based and one that learns with Q-learning. <a href="https://youtu.be/i6j9sf0AAwI">▶️ Watch the video</a><br><sub>JavaScript, Mineflayer</sub></td>
 </tr>
 <tr>
-<td width="320"><a href="https://github.com/cw-korn/pcg_exercise_generator"><img src="https://raw.githubusercontent.com/cw-korn/pcg_exercise_generator/main/docs/preview.png" width="300" alt="A generated loop exercise"></a></td>
+<td width="320"><a href="https://github.com/cw-korn/pcg_exercise_generator"><img src="https://raw.githubusercontent.com/cw-korn/pcg_exercise_generator/main/docs/exercise.png" width="300" alt="A generated loop exercise"></a></td>
 <td><b><a href="https://github.com/cw-korn/pcg_exercise_generator">Python loop exercise generator</a></b><br>Generates fill-in-the-blank coding exercises and tracks your progress<br><sub>Python</sub></td>
 </tr>
 </table>
