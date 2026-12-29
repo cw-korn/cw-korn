@@ -1,13 +1,6 @@
 # 💫 About Me:
 🎓 I'm a master's student in information science at JAIST in Japan, with a background in computer engineering.<br>🛠️ I like building apps, bots and small tools, and experimenting with AI agents.<br>💬 Contact me on social media ⬇️
 
-## 🚀 Projects:
-| Project | What it is | Built with |
-|---|---|---|
-| [Thock](https://github.com/cw-korn/thock) | Windows tray app that plays real mechanical keyboard sounds as you type | C#, .NET |
-| [Minecraft agents](https://github.com/cw-korn/minecraft-agents) | Two combat bots, one rule-based and one that learns with Q-learning ([video](https://youtu.be/i6j9sf0AAwI)) | JavaScript, Mineflayer |
-| [Python loop exercise generator](https://github.com/cw-korn/pcg_exercise_generator) | Generates fill-in-the-blank coding exercises and tracks your progress | Python |
-
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cw.korn_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/cwkorn) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/PopKorn0505) 
 
