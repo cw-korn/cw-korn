@@ -1,5 +1,9 @@
-# 💫 About Me:
-🎓 I'm a master's student in information science at JAIST in Japan, with a background in computer engineering.<br>🛠️ I like building apps, bots and small tools, and experimenting with AI agents.<br>💬 Contact me on social media ⬇️
+# Hi, I'm Korn 👋
+I'm a master's student in information science at JAIST in Japan, with a background in computer engineering.
+
+- 🤖 I experiment with game AI and AI agents, like Minecraft bots that fight mobs using Q-learning
+- 🛠️ I build tools for everyday use, like an app that makes a laptop sound like a mechanical keyboard
+- 💬 You can reach me through the links below
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cw.korn_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/cwkorn) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/PopKorn0505) 
