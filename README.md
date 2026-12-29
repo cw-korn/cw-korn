@@ -14,3 +14,7 @@ I'm a master's student in information science at JAIST in Japan, with a backgrou
 
 **Data, services and tools**<br>
 ![Firebase](https://img.shields.io/badge/Firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat&logo=cloudflare&logoColor=white) ![LINE Messaging API](https://img.shields.io/badge/LINE%20Messaging%20API-00C300?style=flat&logo=line&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white)
+
+# 📊 GitHub Stats:
+
+![Languages across my repositories](assets/languages.svg)
