@@ -1,6 +1,14 @@
 # 💫 About Me:
-🔭 I’m computer engineering student trying to get into tech.<br>🌱 I’m currently learning React and Kotlin for my internship and senior project<br>💬 contact me using these social medias ⬇️⬇️⬇️
+🎓 I'm a master's student in information science at JAIST in Japan, with a background in computer engineering.<br>🛠️ I like building apps, bots and small tools, and experimenting with AI agents.<br>💬 Contact me on social media ⬇️
 
+## 🚀 Projects:
+| Project | What it is | Built with |
+|---|---|---|
+| [Thock](https://github.com/cw-korn/thock) | Windows tray app that plays real mechanical keyboard sounds as you type | C#, .NET |
+| [Minecraft agents](https://github.com/cw-korn/minecraft-agents) | Two combat bots, one rule-based and one that learns with Q-learning | JavaScript, Mineflayer |
+| [Python loop exercise generator](https://github.com/cw-korn/pcg_exercise_generator) | Generates fill-in-the-blank coding exercises and tracks your progress | Python |
+| [Story share alert](https://github.com/cw-korn/story-share-alert) | Notifies you when your Instagram story's share count goes up | Python |
+| [Senior project prototype](https://github.com/cw-korn/senior-project) | Early Android prototype of an app for learning C | Kotlin, Jetpack Compose |
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cw.korn_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/cwkorn) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/PopKorn0505) 
